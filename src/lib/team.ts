@@ -7,14 +7,43 @@ import carport5 from "@/assets/projects/carport-5.jpg.asset.json";
 import condoSections from "@/assets/projects/condo-sections.jpg.asset.json";
 import pmPlFloor from "@/assets/projects/permit-pl-floor.jpg.asset.json";
 import adu9 from "@/assets/projects/adu-9.jpg.asset.json";
+import josephPortrait from "@/assets/joseph-richard-barron.webp.asset.json";
 
 export const founder = {
-  name: "Tommy",
+  name: "Abdulhakim",
   role: "Founder & Project Director",
-  bio: "Tommy founded ADERON Design Group to give homeowners, contractors and developers a single, organized point of contact for architectural and engineering documentation. He leads project intake, sets the scope with each client, coordinates the disciplines working on a drawing package and keeps communication clear from the first call to final delivery. His focus is simple: thoughtful design, practical documents and a process clients can follow.",
-  /** Set to an approved photograph of Tommy when one is supplied. */
+  bio: "Abdulhakim leads ADERON Design Group to give homeowners, contractors and developers a single, organized point of contact for architectural and engineering documentation. He leads project intake, sets the scope with each client, coordinates the disciplines working on a drawing package and keeps communication clear from the first call to final delivery. His focus is simple: thoughtful design, practical documents and a process clients can follow. Coordinates architectural, structural, civil and MEP drafting, permit corrections and resubmittals for residential and commercial projects.",
+  /** Use a genuine supplied founder photo when one is provided. */
   photo: null as string | null,
 };
+
+export type TeamProfessional = {
+  name: string;
+  role: string;
+  bio: string;
+  photo: string | null;
+  imageAlt: string;
+  icon: typeof Landmark;
+};
+
+export const teamProfessionals: TeamProfessional[] = [
+  {
+    name: "Tommy C. Muse Jr., PE #103108",
+    role: "Civil Engineer / Permit & Engineering Coordinator",
+    bio: "Multi-discipline drawing coordination, city reviewer comment tracking, and commercial and residential plan submittals across the U.S.",
+    photo: null,
+    imageAlt: "",
+    icon: Landmark,
+  },
+  {
+    name: "Joseph Richard Barron, PE #120014",
+    role: "Structural Engineer Consultant",
+    bio: "Texas PE, Structural. Provides structural review and sealed evaluation letters where required, subject to project confirmation.",
+    photo: josephPortrait.url,
+    imageAlt: "Portrait of Joseph Richard Barron",
+    icon: Layers3,
+  },
+];
 
 export type Capability = {
   title: string;

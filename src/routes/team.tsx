@@ -7,14 +7,14 @@ import { LicensedReview } from "@/components/site/LicensedReview";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { pageMeta } from "@/lib/site";
-import { founder } from "@/lib/team";
+import { founder, teamProfessionals } from "@/lib/team";
 
 export const Route = createFileRoute("/team")({
   head: () =>
     pageMeta({
       title: "Our Team & Capabilities",
       description:
-        "ADERON Design Group is led by founder Tommy and coordinates architectural, civil, structural, mechanical, electrical, plumbing, CAD/BIM and permit drawing work.",
+        "ADERON Design Group is led by founder Abdulhakim and coordinates architectural, civil, structural, mechanical, electrical, plumbing, CAD/BIM and permit drawing work.",
       path: "/team",
     }),
   component: TeamPage,
@@ -42,9 +42,48 @@ function TeamPage() {
             <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">{founder.bio}</p>
             <Button asChild className="mt-8">
               <Link to="/contact">
-                Contact Tommy <ArrowRight />
+                Contact Abdulhakim <ArrowRight />
               </Link>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-y">
+        <div className="container-site">
+          <SectionHeading
+            eyebrow="Engineering professionals"
+            title="Specialist Expertise. Coordinated Delivery."
+            intro="Project-specific civil and structural coordination, with professional review and sealed work provided where required and subject to confirmation."
+          />
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+            {teamProfessionals.map((person, index) => (
+              <Reveal key={person.name} delay={index * 80}>
+                <article className="grid h-full overflow-hidden border border-border bg-card sm:grid-cols-[0.85fr_1.15fr]">
+                  <div className="relative min-h-72 overflow-hidden bg-navy blueprint-grid">
+                    {person.photo ? (
+                      <img
+                        src={person.photo}
+                        alt={person.imageAlt}
+                        loading="lazy"
+                        width={1264}
+                        height={1936}
+                        className="absolute inset-0 h-full w-full object-cover object-top"
+                      />
+                    ) : (
+                      <div className="grid h-full min-h-72 place-items-center p-8 text-primary-foreground">
+                        <person.icon className="h-14 w-14 opacity-80" aria-hidden="true" />
+                      </div>
+                    )}
+                  </div>
+                  <div className="flex flex-col justify-center p-6 sm:p-8">
+                    <p className="eyebrow text-royal">{person.role}</p>
+                    <h3 className="mt-3 text-2xl font-bold leading-tight text-foreground">{person.name}</h3>
+                    <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">{person.bio}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>
