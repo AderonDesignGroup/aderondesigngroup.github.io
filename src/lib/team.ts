@@ -10,10 +10,17 @@ import adu9 from "@/assets/projects/adu-9.jpg.asset.json";
 import josephPortrait from "@/assets/joseph-richard-barron.webp.asset.json";
 
 export const founder = {
+  name: "Tommy",
+  role: "Founder & Project Director",
+  bio: "Tommy founded ADERON Design Group to give homeowners, contractors and developers a single, organized point of contact for architectural and engineering documentation. He leads project intake, sets the scope with each client, coordinates the disciplines working on a drawing package and keeps communication clear from the first call to final delivery. His focus is simple: thoughtful design, practical documents and a process clients can follow.",
+  /** Use a genuine supplied founder photo when one is provided. */
+  photo: null as string | null,
+};
+
+export const teamPageFounder = {
   name: "Abdulhakim",
   role: "Founder & Project Director",
-  bio: "Abdulhakim leads ADERON Design Group to give homeowners, contractors and developers a single, organized point of contact for architectural and engineering documentation. He leads project intake, sets the scope with each client, coordinates the disciplines working on a drawing package and keeps communication clear from the first call to final delivery. His focus is simple: thoughtful design, practical documents and a process clients can follow. Coordinates architectural, structural, civil and MEP drafting, permit corrections and resubmittals for residential and commercial projects.",
-  /** Use a genuine supplied founder photo when one is provided. */
+  bio: "Abdulhakim leads ADERON Design Group to give homeowners, contractors and developers a single, organized point of contact for architectural and engineering documentation. He leads project intake, sets the scope with each client, coordinates the disciplines working on a drawing package and keeps communication clear from the first call to final delivery. His focus is simple: thoughtful design, practical documents and a process clients can follow. He also coordinates architectural, structural, civil and MEP drafting, permit corrections and resubmittals for residential and commercial projects.",
   photo: null as string | null,
 };
 

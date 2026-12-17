@@ -7,7 +7,7 @@ import { LicensedReview } from "@/components/site/LicensedReview";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { pageMeta } from "@/lib/site";
-import { founder, teamProfessionals } from "@/lib/team";
+import { teamPageFounder, teamProfessionals } from "@/lib/team";
 
 export const Route = createFileRoute("/team")({
   head: () =>
@@ -33,13 +33,13 @@ function TeamPage() {
       <section className="section-y">
         <div className="container-site grid items-center gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <Reveal className="relative corner-marks">
-            <FounderVisual />
+            <FounderVisual founder={teamPageFounder} />
           </Reveal>
           <div>
             <span className="eyebrow text-royal">Founder</span>
-            <h2 className="mt-3 text-5xl font-extrabold text-foreground sm:text-6xl">{founder.name}</h2>
-            <p className="mt-3 text-xl font-semibold text-royal">{founder.role}</p>
-            <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">{founder.bio}</p>
+            <h2 className="mt-3 text-5xl font-extrabold text-foreground sm:text-6xl">{teamPageFounder.name}</h2>
+            <p className="mt-3 text-xl font-semibold text-royal">{teamPageFounder.role}</p>
+            <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">{teamPageFounder.bio}</p>
             <Button asChild className="mt-8">
               <Link to="/contact">
                 Contact Abdulhakim <ArrowRight />

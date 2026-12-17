@@ -46,12 +46,12 @@ export function CapabilityGrid({ limit }: { limit?: number }) {
 }
 
 /** Founder visual: Tommy's approved photograph when supplied, otherwise the official logo. */
-export function FounderVisual({ className }: { className?: string }) {
-  if (founder.photo) {
+export function FounderVisual({ className, founder: profile = founder }: { className?: string; founder?: typeof founder }) {
+  if (profile.photo) {
     return (
       <img
-        src={founder.photo}
-        alt={`${founder.name}, ${founder.role}`}
+        src={profile.photo}
+        alt={`${profile.name}, ${profile.role}`}
         width={800}
         height={1000}
         className={`aspect-[4/5] w-full object-cover object-top ${className ?? ""}`}
