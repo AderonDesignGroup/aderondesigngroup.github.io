@@ -40,6 +40,7 @@ function TeamPage() {
             <h2 className="mt-3 text-5xl font-extrabold text-foreground sm:text-6xl">{teamPageFounder.name}</h2>
             <p className="mt-3 text-xl font-semibold text-royal">{teamPageFounder.role}</p>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">{teamPageFounder.bio}</p>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">{teamPageFounder.scope}</p>
             <Button asChild className="mt-8">
               <Link to="/contact">
                 Contact Abdulhakim <ArrowRight />
